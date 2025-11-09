@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="container">
+    <div class="form-container">
+        <div class="head">
+        <h1>Get Started Now</h1>
+        <p>Enter your credentials to login to your account</p>
+        </div>
+        <div class="social-auth">
+        <button><i class="fa-brands fa-google"></i>Sign up with Google</button>
+        <button><i class="fa-brands fa-apple"></i>Sign up with Apple</button>
+        </div>
+        
+        <div class="form">
+        <form action="/login" method="post">
+            <label for="text">Username</label>
+            <input type="text" name="username" id="username" required placeholder="Flexisafe1234"><br><br>
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email" required placeholder="Flexisafe1234@gmail.com"><br><br>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+            <label for="checkbox">Remember me</label>
+            <input type="checkbox" name="checkbox" id="checkbox">
+            <button type="submit" class="login">Login</button>
+        </form>
+        <p>Don't have an account? <a href="/signup">Sign up</a></p>
+        </div>
+    </div>
+    
+    <div class="side-image">
+        <img src="side-image.png" alt="Side Image">
+    </div>
+</body>
+</html>
